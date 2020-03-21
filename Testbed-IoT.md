@@ -1,14 +1,14 @@
 The IoT Testbed consists of the following elements:
-- WRIO-InternetOS as a rendering engine (https://github.com/webRunes/WRIO-InternetOS)
-- Gateways Server for the Testbed to manage and perform tasks on Sensors (https://github.com/webRunes/Testbed-GatewayServer)
-- Gateway of Sensor to communicate with the Gateways Server in the cloud (https://github.com/webRunes/Testbed-Gateway)
-- Sensors as a Zolertia App (https://github.com/webRunes/Testbed-Sensors)
+- WRIO-InternetOS as a rendering engine (https://github.com/WRIOLtd/WRIO-InternetOS)
+- Gateways Server for the Testbed to manage and perform tasks on Sensors (https://github.com/WRIOLtd/Testbed-GatewayServer)
+- Gateway of Sensor to communicate with the Gateways Server in the cloud (https://github.com/WRIOLtd/Testbed-Gateway)
+- Sensors as a Zolertia App (https://github.com/WRIOLtd/Testbed-Sensors)
 
 To make WRIO-InternetOS working with the back-end services, there are several steps needs to follow:
 
-- Deploy https://github.com/webRunes/Testbed-GatewayServer
-- Add a reference to the Gateway Server in config.js (https://github.com/webRunes/WRIO-InternetOS/blob/master/src/config.js) of WRIO-InternetOS project, so it can utilize the Gateway`s API
-- To deploy the Gateway and Sensors releases start jFed Experiment using the package (https://github.com/webRunes/jFed-Experimenter-Toolkit) on Zolertia based sensor
+- Deploy https://github.com/WRIOLtd/Testbed-GatewayServer
+- Add a reference to the Gateway Server in config.js (https://github.com/WRIOLtd/WRIO-InternetOS/blob/master/src/config.js) of WRIO-InternetOS project, so it can utilize the Gateway`s API
+- To deploy the Gateway and Sensors releases start jFed Experiment using the package (https://github.com/WRIOLtd/jFed-Experimenter-Toolkit) on Zolertia based sensor
 
 That`s it.
 
@@ -34,7 +34,7 @@ These components collaborate with each other to make the system work. WRIO-Inter
 
 # Compile and Install modules
 ## How to compile and deploy WRIO-InternetOS 
-Please take a look at https://github.com/webRunes/WRIO-local-dev/blob/master/readme.md and https://github.com/webRunes/WRIO-InternetOS/wiki/Testbed-IoT for this
+Please take a look at https://github.com/webRunes/WRIO-local-dev/blob/master/readme.md and https://github.com/WRIOLtd/WRIO-InternetOS/wiki/Testbed-IoT for this
 
 ## How to compile and deploy Gateway Server on Heroku 
 Download latest code from Github
