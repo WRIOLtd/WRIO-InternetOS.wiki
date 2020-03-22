@@ -10,7 +10,8 @@ To make WRIO-InternetOS working with the back-end services, there are several st
 - Add a reference to the Gateway Server in config.js (https://github.com/WRIOLtd/WRIO-InternetOS/blob/master/src/config.js) of WRIO-InternetOS project, so it can utilize the Gateway`s API
 - To deploy the Gateway and Sensors releases start jFed Experiment using the package (https://github.com/WRIOLtd/jFed-Experimenter-Toolkit) on Zolertia based sensor
 
-That`s it. For further details check our video tutorial at https://youtu.be/8EC_BVebblE
+That`s it. For further details check our video tutorial at https://www.youtube.com/watch?v=E5fCijBUe70
+DON'T FORGET TO TURN ON SUBTITLES!
 
 # Requirement: 
 * An account on ilabt https://doc.ilabt.imec.be/ilabt/wilab/getting_started.html
